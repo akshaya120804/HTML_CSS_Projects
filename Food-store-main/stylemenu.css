@@ -1,0 +1,230 @@
+.food{
+    background-image: url(b1.webp);
+    background-repeat: no-repeat;
+    background-size: cover;
+    width: 1800px;
+    height: 100vh;
+    padding-top: 50px;
+    padding-left: 10px;
+    display: flex;
+    flex-direction: row;
+    background-attachment: fixed;
+
+}
+.pani{
+    background: transparent;
+    border: 5px solid rgb(161, 160, 160);
+    backdrop-filter: blur(25px);
+    border-radius: 20px;
+    height: 500px;
+    width: 300px;
+    padding: 20px 20px 20px 20px;
+    margin-right:20px;
+
+}
+.rate{
+    display: flex;
+    flex-direction: row;
+}
+.rate h2{
+    padding-right: 95px;
+    font-size:25px;
+    padding-top: 0px;
+    color: rgba(75, 74, 74, 0.986);
+}
+.rate button{
+    width: 100px;
+    height: 40px;
+    margin-top: 20px;
+    background-color: antiquewhite;
+    border-radius: 5px;
+}
+.pani img{
+    padding-bottom: 15px;
+}
+.price{
+    display: flex;
+    flex-direction: row;
+}
+.price p{
+    padding-right:100px;
+    font-weight: bolder;
+    font-size: 20px;
+}
+.order button{
+    width: 250px;
+    height: 40px;
+    margin-top: 20px;
+    margin-left: 23px;
+    border-radius: 10px;
+    background-color: bisque
+}
+.order button:hover{
+    font-weight: bolder;
+    background-color: rgb(134, 134, 247);
+}
+
+
+.potato{
+    background: transparent;
+    border: 5px solid rgb(161, 160, 160);
+    backdrop-filter: blur(25px);
+    border-radius: 20px;
+    height: 500px;
+    width: 300px;
+    padding: 20px 20px 20px 20px;
+    margin-right:20px;
+
+}
+.rate1{
+    display: flex;
+    flex-direction: row;
+}
+.rate1 h2{
+    padding-right: 95px;
+    font-size:25px;
+    padding-top: 0px;
+    color: rgba(75, 74, 74, 0.986);
+}
+.rate1 button{
+    width: 100px;
+    height: 40px;
+    margin-top: 20px;
+    background-color: antiquewhite;
+    border-radius: 5px;
+}
+.potato img{
+    padding-bottom: 15px;
+}
+.price1{
+    display: flex;
+    flex-direction: row;
+}
+.price1 p{
+    padding-right:100px;
+    font-weight: bolder;
+    font-size: 20px;
+}
+.order1 button{
+    width: 250px;
+    height: 40px;
+    margin-top: 20px;
+    margin-left: 23px;
+    border-radius: 10px;
+    background-color: bisque
+}
+.order1 button:hover{
+    font-weight: bolder;
+    background-color: rgb(134, 134, 247);
+}
+
+
+.kalan{
+    background: transparent;
+    border: 5px solid rgb(161, 160, 160);
+    backdrop-filter: blur(25px);
+    border-radius: 20px;
+    height: 500px;
+    width: 300px;
+    padding: 20px 20px 20px 20px;
+    margin-right:20px;
+
+}
+.rate2{
+    display: flex;
+    flex-direction: row;
+}
+.rate2 h2{
+    padding-right: 95px;
+    font-size:25px;
+    padding-top: 0px;
+    color: rgba(75, 74, 74, 0.986);
+}
+.rate2 button{
+    width: 100px;
+    height: 40px;
+    margin-top: 20px;
+    background-color: antiquewhite;
+    border-radius: 5px;
+}
+.kalan img{
+    padding-bottom: 15px;
+}
+.price2{
+    display: flex;
+    flex-direction: row;
+}
+.price2 p{
+    padding-right:100px;
+    font-weight: bolder;
+    font-size: 20px;
+}
+.order2 button{
+    width: 250px;
+    height: 40px;
+    margin-top: 20px;
+    margin-left: 23px;
+    border-radius: 10px;
+    background-color: bisque
+}
+.order2 button:hover{
+    font-weight: bolder;
+    background-color: rgb(134, 134, 247);
+}
+
+
+
+.pav{
+    background: transparent;
+    border: 5px solid rgb(161, 160, 160);
+    backdrop-filter: blur(25px);
+    border-radius: 20px;
+    height: 500px;
+    width: 300px;
+    padding: 20px 20px 20px 20px;
+    margin-right:20px;
+
+}
+.rate3{
+    display: flex;
+    flex-direction: row;
+}
+.rate3 h2{
+    padding-right: 95px;
+    font-size:25px;
+    padding-top: 0px;
+    color: rgba(75, 74, 74, 0.986);
+}
+.rate3 button{
+    width: 100px;
+    height: 40px;
+    margin-top: 20px;
+    background-color: antiquewhite;
+    border-radius: 5px;
+}
+.pav img{
+    padding-bottom: 15px;
+}
+.price3{
+    display: flex;
+    flex-direction: row;
+}
+.price3 p{
+    padding-right:100px;
+    font-weight: bolder;
+    font-size: 20px;
+}
+.order3 button{
+    width: 250px;
+    height: 40px;
+    margin-top: 20px;
+    margin-left: 23px;
+    border-radius: 10px;
+    background-color: bisque
+}
+.order3 button:hover{
+    font-weight: bolder;
+    background-color: rgb(134, 134, 247);
+}
+
+
